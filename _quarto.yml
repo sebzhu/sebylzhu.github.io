@@ -1,0 +1,29 @@
+project:
+  type: website
+  output-dir: docs
+
+website:
+  title: "Yanlin Zhu"
+  navbar:
+    right:
+      - text: "Home"
+        href: index.qmd
+      - text: "Research"
+        href: research.qmd
+      - text: "Teaching"
+        href: teaching.qmd
+      - text: "CV"
+        href: cv.pdf
+      - icon: github
+        href: https://github.com/sebylzhu/
+        aria-label: GitHub
+      - icon: envelope
+        href: mailto:yzz0230@auburn.edu
+        aria-label: Email
+
+format:
+  html:
+    theme: journal
+    css: styles.css
+    toc: false
+

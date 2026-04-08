@@ -1,0 +1,6 @@
+/.quarto/
+/_extensions
+/.luarc.json
+/**/.DS_Store
+
+**/*.quarto_ipynb
