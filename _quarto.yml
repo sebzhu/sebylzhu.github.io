@@ -15,7 +15,7 @@ website:
       - text: "CV"
         href: cv.pdf
       - icon: github
-        href: https://github.com/sebylzhu/
+        href: https://github.com/sebzhu/
         aria-label: GitHub
       - icon: envelope
         href: mailto:yzz0230@auburn.edu
