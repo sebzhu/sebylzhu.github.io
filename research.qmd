@@ -4,9 +4,9 @@ title: "Research"
 
 ## Working Paper
 
-**"Beyond Cropland: The Impact of Conservation Reserve Program on Local Agribusiness Industry"** with Ruiqing Miao & Joshua Duke, Submitted to Applied Economic Perspetives and Policy
+**"The Impact of Conservation Reserve Program on Local Agricultural Expenses"** with Ruiqing Miao & Joshua Duke, Revise & Resubmit at Applied Economic Perspectives and Policy
 
-> **Abstract:** This study finds economically modest, yet statistically significant, average impact of county-level Conservation Reserve Program (CRP) enrollment on local agricultural expenses. A 1% increase in CRP acreage reduces total agricultural expenses by 0.018%. However, considerable impact heterogeneity is found by expense category and by region. Labor, seed and plant, supply and repair expenses decline the most (0.046% to 0.054%) for a 1% increase in CRP acreage, while animals, chemicals, depreciation, fertilizer, fuel, and rent expenses are unresponsive. Regionally, the negative effect is the largest in the Southeast, whereas the Midwest exhibits positive responses. 
+> **Abstract:** We find economically modest, yet statistically significant, impact of county-level Conservation Reserve Program (CRP) enrollment on local agricultural expenses. A 1% increase in CRP enrollment reduces total agricultural expenses by 0.046%. Considerable impact heterogeneity exists across expense categories and regions. For a 1% increase in CRP acreage, seed and plant, labor, chemical, rent, fertilizer, and supply and repair expenses decline the most, ranging from 0.071% to 0.185%, while animal and fuel expenses increase by 0.215% and 0.060%, respectively. Ag-service, feed, interest, tax, and depreciation expenses are unresponsive. The negative effect is most pronounced in the Midwest and the Great Plains.
 
 
 **"The Efficiency and Spatial Effects of Pecuniary Externalities on Land Value Taxation: Evidence from an Economic Laboratory Experiment"** with Joshua M. Duke & Tianhang Gao
